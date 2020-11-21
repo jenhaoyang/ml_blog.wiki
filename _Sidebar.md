@@ -1,1 +1,2 @@
-[[Pytorch 建立resnet]]
+* [[Pytorch 建立resnet]]
+* [[cross validation]]

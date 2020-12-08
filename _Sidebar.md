@@ -3,6 +3,7 @@
 * [[醫療AI比賽]]
 * [[side project]]
 * [[unit test deep learning]]
+* [[segmentation 種類]]
 
 python
 * [[python 緩存機制 functools.lru_cache]]

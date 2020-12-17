@@ -4,6 +4,7 @@
 * [[side project]]
 * [[unit test deep learning]]
 * [[segmentation 種類]]
+* [[vision transformer]]
 
 python
 * [[python 緩存機制 functools.lru_cache]]

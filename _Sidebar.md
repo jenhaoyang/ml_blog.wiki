@@ -1,3 +1,7 @@
+Neural Network
+* [[簡單Conv net]]
+
+Note
 * [[Pytorch 建立resnet]]
 * [[cross validation]]
 * [[醫療AI比賽]]

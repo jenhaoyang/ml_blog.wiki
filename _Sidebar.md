@@ -1,5 +1,5 @@
-optimization
-*[[Batch Normalization]]
+optimization  
+* [[Batch Normalization]]
 
 Neural Network
 * [[簡單Conv net]]

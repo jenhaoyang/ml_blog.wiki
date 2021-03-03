@@ -31,3 +31,4 @@ Unet
 
 ResNet
 * [[實作ResNet]]
+* [[直觀理解Resnet]]

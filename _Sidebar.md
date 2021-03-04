@@ -35,4 +35,4 @@ ResNet
 * [[直觀理解Resnet]]
 
 FaceRecognition
-* [[https://paperswithcode.com/dataset/lfw]]
+* [[VarGFaceNet]]

@@ -36,3 +36,6 @@ ResNet
 
 FaceRecognition
 * [[VarGFaceNet]]
+
+Debug
+* [[Debug 教學]]

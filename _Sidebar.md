@@ -8,6 +8,9 @@ Neural Network
 * [[SimpleITK]]
 * [[肺部CT相關]]
 
+Dataset
+* [[Lung CT]]
+
 Note
 * [[Pytorch 建立resnet]]
 * [[cross validation]]

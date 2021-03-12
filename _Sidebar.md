@@ -1,6 +1,9 @@
 optimization  
 * [[Batch Normalization]]
 
+Pytorch
+* [[多機訓練]]
+
 Neural Network
 * [[簡單Conv net]]
 

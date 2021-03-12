@@ -14,6 +14,9 @@ Neural Network
 Dataset
 * [[Lung CT]]
 
+Jupyter Notebook
+* [[繪圖]]
+
 Note
 * [[Pytorch 建立resnet]]
 * [[cross validation]]

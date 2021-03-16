@@ -3,6 +3,7 @@ optimization
 
 Pytorch
 * [[多機訓練]]
+* [[讀取照片]]
 
 Neural Network
 * [[簡單Conv net]]

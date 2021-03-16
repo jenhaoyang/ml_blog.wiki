@@ -1,3 +1,6 @@
+圖片相關
+* [[ opencv, PIL, Pytorch, skimage差異]]
+
 optimization  
 * [[Batch Normalization]]
 

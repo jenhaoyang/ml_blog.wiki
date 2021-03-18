@@ -1,3 +1,6 @@
+演講
+* [[研討會]]
+
 圖片相關
 * [[ opencv, PIL, Pytorch, skimage差異]]
 

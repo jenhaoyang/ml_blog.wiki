@@ -26,6 +26,7 @@ Jupyter Notebook
 * [[繪圖]]
 * [[extension]]
 * [[互動式3D影像]]
+* [[useful magic function]]
 
 Note
 * [[Pytorch 建立resnet]]

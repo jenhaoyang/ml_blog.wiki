@@ -43,6 +43,7 @@ python
 
 Project
 * [[Lung Nodule]]
+* [[利用rabbitmq進行偵測]]
 
 論文
 * [[閱讀論文]]

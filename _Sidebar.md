@@ -60,6 +60,7 @@ ResNet
 
 YOLO
 * [[YOLOv4]]
+* [[yolo to ONNX]]
 
 FaceRecognition
 * [[VarGFaceNet]]

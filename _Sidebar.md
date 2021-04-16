@@ -12,7 +12,7 @@ Pytorch
 * [[讀取照片]]
 * [[使用GPU進行推論(inference)]]
 * [[best practice]]
-* [[分同步偵測]]
+* [[非同步偵測]]
 
 Neural Network
 * [[簡單Conv net]]

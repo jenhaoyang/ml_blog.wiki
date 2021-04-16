@@ -11,6 +11,7 @@ Pytorch
 * [[多機訓練]]
 * [[讀取照片]]
 * [[使用GPU進行推論(inference)]]
+* [[best practice]]
 
 Neural Network
 * [[簡單Conv net]]

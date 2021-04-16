@@ -7,6 +7,9 @@
 optimization  
 * [[Batch Normalization]]
 
+部屬模型
+* [[RedisAI]]
+
 Pytorch
 * [[多機訓練]]
 * [[讀取照片]]

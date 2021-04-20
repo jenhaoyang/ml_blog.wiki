@@ -64,6 +64,7 @@ ResNet
 YOLO
 * [[YOLOv4]]
 * [[yolo to ONNX]]
+* [[darknet weights converter]]
 
 FaceRecognition
 * [[VarGFaceNet]]

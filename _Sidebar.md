@@ -9,6 +9,7 @@ optimization
 
 部屬模型
 * [[RedisAI]]
+* [[Ray server]]
 
 Pytorch
 * [[多機訓練]]

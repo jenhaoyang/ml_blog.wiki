@@ -1,2 +1,2 @@
 參考:  
-https://docs.ray.io/en/master/serve/deployment.html  
+https://medium.com/distributed-computing-with-ray/machine-learning-serving-is-broken-f59aff2d607f  

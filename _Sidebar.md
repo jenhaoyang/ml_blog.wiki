@@ -42,6 +42,7 @@ Note
 * [[unit test deep learning]]
 * [[segmentation 種類]]
 * [[Vision Transformers]]
+* [[Install dlib]]
 
 python
 * [[python 緩存機制 functools.lru_cache]]

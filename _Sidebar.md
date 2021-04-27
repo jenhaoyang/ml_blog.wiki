@@ -49,7 +49,7 @@ python
 * [[安裝Pytorch遇到no space left]]
 
 OpenCV
-* [[read write from bytes string]]
+* [[read write bytes string image]]
 
 Project
 * [[Lung Nodule]]

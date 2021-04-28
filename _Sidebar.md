@@ -18,6 +18,9 @@ Pytorch
 * [[best practice]]
 * [[非同步偵測]]
 
+Numpy
+* [[視覺化理解numpy]]
+
 Neural Network
 * [[簡單Conv net]]
 

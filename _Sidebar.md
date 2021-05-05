@@ -93,6 +93,7 @@ Object Tracking
 * [[Multiple Object Tracking]]
 * [[Deep SORT]]
 * [[One Shot Multi-Object Tracking Overview]]
+* [[【MOT】对FairMOT深度解析]]
 
 資源
 * [[課程]]

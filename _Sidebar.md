@@ -91,6 +91,7 @@ Debug
 
 Object Tracking
 * [[Multiple Object Tracking]]
+* [[Deep SORT]]
 
 資源
 * [[課程]]

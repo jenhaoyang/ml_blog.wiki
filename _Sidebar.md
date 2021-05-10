@@ -95,6 +95,7 @@ Object Tracking
 * [[One Shot Multi-Object Tracking Overview]]
 * [[【MOT】对FairMOT深度解析]]
 * [[metrics說明]]
+* [[【MOT】详解SORT与卡尔曼滤波算法]]
 
 資源
 * [[課程]]

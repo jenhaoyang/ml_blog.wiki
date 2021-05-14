@@ -100,7 +100,7 @@ Object Tracking
 
 車牌辨識
 * [[github專案]]
-* [[OpenALPR]]
+* [[License Plate Detection and Recognition in Unconstrained Scenarios]]
 
 資源
 * [[課程]]

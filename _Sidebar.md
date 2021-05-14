@@ -100,7 +100,7 @@ Object Tracking
 
 車牌辨識
 * [[github專案]]
-* [[WPOD NET]]
+* [[OpenALPR]]
 
 資源
 * [[課程]]

@@ -101,7 +101,7 @@ Object Tracking
 車牌辨識
 * [[github專案]]
 * [[License Plate Detection and Recognition in Unconstrained Scenarios]]
-* [[Plate Recognition]]
+* [[相關論文整理]]
 
 資源
 * [[課程]]

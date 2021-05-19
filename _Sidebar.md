@@ -53,6 +53,7 @@ python
 
 OpenCV
 * [[read write bytes string image]]
+* [[opencv with cuda]]
 
 Project
 * [[Lung Nodule]]

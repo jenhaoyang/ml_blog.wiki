@@ -73,6 +73,7 @@ YOLO
 * [[YOLOv4]]
 * [[yolo to ONNX]]
 * [[darknet weights converter]]
+* [[yolo python]]
 
 參考專案
 * [[監視系統]]

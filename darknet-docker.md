@@ -46,3 +46,6 @@ RUN apt-get update \
 COPY --from=builder /usr/local/bin/darknet /usr/local/bin/darknet
 
 ```
+
+參考:  
+https://github.com/daisukekobayashi/darknet-docker  

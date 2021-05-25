@@ -54,6 +54,7 @@ python
 OpenCV
 * [[read write bytes string image]]
 * [[opencv with cuda]]
+* [[docker 安裝opencv python]]
 
 Project
 * [[Lung Nodule]]

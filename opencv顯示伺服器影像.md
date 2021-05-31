@@ -1,4 +1,4 @@
-```
+```python
 # zmqimage.py -- classes to send, receive and display cv2 images via zmq
 #     based on serialization in pyzmq docs and pyzmq/examples/serialization
 

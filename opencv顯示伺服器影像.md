@@ -13,8 +13,8 @@ USAGE:
         # imageShowServer.py 
         import zmqimage
         zmq = zmqimage.zmqImageShowServer()
-        print "Starting zmqImageShow Server..."
-        print "  press Ctrl-C to stop"
+        print ("Starting zmqImageShow Server...")
+        print ("  press Ctrl-C to stop")
         while True:       # Until Ctrl-C is pressed, will repeatedly
             zmq.imshow()  # display images sent from the headless computer
     Run the above program by:
@@ -30,7 +30,7 @@ USAGE:
         import numpy as np
         import cv2
         import zmqimage
-        print "Connecting to zmqShowImage Server ... "
+        print ("Connecting to zmqShowImage Server ... ")
         zmq = zmqimage.zmqConnect()
         image = np.zeros((500, 500), dtype="uint8")
         zmq.imshow("Zero Image 500 x 500", image)

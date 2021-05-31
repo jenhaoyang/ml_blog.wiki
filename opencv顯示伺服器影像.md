@@ -2,7 +2,7 @@ Using imageZMQ, this is possible with 11 lines of Python on each Raspberry Pi an
 
 First, run this code on the Mac (or other display computer):
 
-
+```
  1   # run this program on the Mac to display image streams from multiple RPis
  2   import cv2
  3   import imagezmq
@@ -12,9 +12,11 @@ First, run this code on the Mac (or other display computer):
  7       cv2.imshow(rpi_name, image) # 1 window for each RPi
  8       cv2.waitKey(1)
  9       image_hub.send_reply(b'OK')
+```
 
 Then, on each Raspberry Pi, run:
 
+```
  1   # run this program on each RPi to send a labelled image stream
  2   import socket
  3   import time
@@ -29,3 +31,6 @@ Then, on each Raspberry Pi, run:
 12   while True:  # send images as stream until Ctrl-C
 13       image = picam.read()
 14       sender.send_image(rpi_name, image)
+```
+參考:  
+https://github.com/jeffbass/imagezmq  

@@ -18,6 +18,9 @@ Pytorch
 * [[best practice]]
 * [[非同步偵測]]
 
+TensorFlow
+* [[安裝tensorflow1.x]]
+
 Numpy
 * [[視覺化理解numpy]]
 

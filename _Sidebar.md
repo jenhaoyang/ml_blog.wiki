@@ -82,6 +82,7 @@ YOLO
 * [[yolo python]]
 * [[darknet docker]]
 * [[darknet onnx converter]]
+* [[yolo cfg 解析]]
 
 參考專案
 * [[監視系統]]

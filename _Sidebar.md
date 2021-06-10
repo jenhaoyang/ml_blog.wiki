@@ -59,6 +59,8 @@ OpenCV
 * [[opencv with cuda]]
 * [[docker 安裝opencv python]]
 * [[opencv顯示伺服器影像]]
+* [[opencv darknet]]
+* [[opencv dnn with gpu]]
 
 Project
 * [[Lung Nodule]]

@@ -61,6 +61,7 @@ OpenCV
 * [[opencv顯示伺服器影像]]
 * [[opencv darknet]]
 * [[opencv dnn with gpu]]
+* [[opencv docker with gpu]]
 
 Project
 * [[Lung Nodule]]

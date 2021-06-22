@@ -125,3 +125,6 @@ Object Tracking
 * [[網站]]
 * [[資料集]]
 * [[知乎專欄]]
+
+Machine Learning
+* [[Gaussian Mixture Models and EM]]

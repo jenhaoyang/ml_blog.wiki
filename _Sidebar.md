@@ -127,5 +127,8 @@ Object Tracking
 * [[資料集]]
 * [[知乎專欄]]
 
+機器視覺
+* [[演算法DEMO]]
+
 Machine Learning
 * [[Gaussian Mixture Models and EM]]

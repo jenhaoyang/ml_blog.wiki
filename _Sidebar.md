@@ -104,6 +104,7 @@ Debug
 * [[Dataset]]
 * [[論文]]
 * [[範例]]
+* [[可視度評估]]
 
 Object Tracking
 * [[Multiple Object Tracking]]

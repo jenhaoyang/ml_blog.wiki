@@ -106,6 +106,7 @@ Debug
 * [[範例]]
 * [[可視度評估]]
 * [[code]]
+* [[資源]]
 
 Object Tracking
 * [[Multiple Object Tracking]]

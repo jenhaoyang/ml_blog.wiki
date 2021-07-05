@@ -17,6 +17,7 @@ Pytorch
 * [[使用GPU進行推論(inference)]]
 * [[best practice]]
 * [[非同步偵測]]
+* [[訓練資料分割訓練和驗證集]]
 
 TensorFlow
 * [[安裝tensorflow1.x]]

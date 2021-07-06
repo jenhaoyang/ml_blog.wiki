@@ -6,3 +6,6 @@ Image2Weather https://www.cs.ccu.edu.tw/~wtchu/projects/Weather/index.html
 
 BDD100K: A Large-scale Diverse Driving Video Database 有天氣資訊的行車紀錄器影像  
 https://bair.berkeley.edu/blog/2018/05/30/bdd/  
+
+RaidaR 雨天照片資料集
+https://raidar-dataset.com/download  

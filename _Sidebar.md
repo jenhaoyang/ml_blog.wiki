@@ -18,6 +18,7 @@ Pytorch
 * [[best practice]]
 * [[非同步偵測]]
 * [[訓練資料分割訓練和驗證集]]
+* [[切割資料集]]
 
 TensorFlow
 * [[安裝tensorflow1.x]]

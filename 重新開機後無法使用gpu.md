@@ -1,4 +1,4 @@
-主因是因為裝了兩個docker  一個用apt  一個用snap
+主因是因為裝了兩個docker  一個用apt  一個用snap  
 In my case, I had docker installed twice, via snap and apt package manager:
 
 After reboot I had:

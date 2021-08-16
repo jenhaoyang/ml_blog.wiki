@@ -146,3 +146,4 @@ RTSP
 
 Nvidia Docker
 * [[安裝]]
+* [[開機後無法使用gpu]]

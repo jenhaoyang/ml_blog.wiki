@@ -149,3 +149,6 @@ RTSP
 Nvidia Docker
 * [[安裝]]
 * [[重新開機後無法使用gpu]]
+
+Matplotlib
+* [[用Xserver顯示遠端ubuntu server的matplotlib畫面]]

@@ -152,3 +152,6 @@ Nvidia Docker
 
 Matplotlib
 * [[用Xserver顯示遠端ubuntu server的matplotlib畫面]]
+
+Kalman and Bayesian Filters
+* [[資源]]

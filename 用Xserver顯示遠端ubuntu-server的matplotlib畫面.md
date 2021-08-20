@@ -30,6 +30,31 @@ Host *
 .
 ```
 * 重啟ssh服務
+* 測試顯示ubuntu應用程式
+```
+$ ssh -X user@hostname
+```
+```
+$ echo $DISPLAY
+```
+應該要顯示類似localhost:10.0的訊息
+試試看開啟gedit
+```
+$ gedit
+```
+
+* Trusted X11 Forwarding
+如果/etc/ssh/ssh_config改動的是```ForwardX11Trusted yes````,顯示的速度會變順暢，但是這樣比較不安全，因為傳輸沒有加密
+可以用下面指令來連線
+```
+$ ssh -Y user@hostname
+```
+* 壓縮x11 forwarding資訊
+利用壓縮也可以提升速度
+```
+$ ssh -X -C user@hostname
+```
+
 3. 將matplotlib backend設定為使用支援x11的
 
 

@@ -1,6 +1,6 @@
 寫深度學習程式的時候經常會使用運算能力比較強的server，如果想要顯示遠端python程式的圖片，我們可以利用matplotlib搭配xerver來顯示圖片。
 步驟如下:
-1. 安裝Xserver並啟用
+# 1. 安裝Xserver並啟用
 * 確認執行X Window system而不是Wayland
 ```
 # echo $XDG_SESSION_TYPE x11
@@ -13,7 +13,7 @@ nano /etc/gdm3/custom.conf
 # Uncomment the line below to force the login screen to use Xorg
 WaylandEnable=false
 ```
-2. 設定ssh並允許x11 forwarding
+# 2. 設定ssh並允許x11 forwarding
 * 啟用ssh
 * 開通X11 forwarding
 ```
@@ -54,9 +54,19 @@ $ ssh -Y user@hostname
 ```
 $ ssh -X -C user@hostname
 ```
+* 在windows使用x11 forwdarding
+  * 要先安裝xserver : [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/)
+  * 利用putty設定開啟x11 forwarding
+  * 用putty連線到server就可以了
 
-3. 將matplotlib backend設定為使用支援x11的
+# 3. 將matplotlib backend設定為使用支援x11的
+* 設定backend
+```
+import matplotlib
+matplotlib.use('GTKAgg')  # Or any other X11 back-end
+# TkAgg  似乎比GTKAgg還快
 
+```
 
 參考:  
 https://www.answertopia.com/ubuntu/displaying-ubuntu-applications-remotely-x11-forwarding/  

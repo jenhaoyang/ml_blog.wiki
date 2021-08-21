@@ -155,3 +155,6 @@ Matplotlib
 
 Kalman and Bayesian Filters
 * [[Kalman and Bayesian Filters資源]]
+
+機率分布
+[[機率分布書]]

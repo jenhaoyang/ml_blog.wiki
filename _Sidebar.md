@@ -157,8 +157,8 @@ Matplotlib
 Kalman and Bayesian Filters
 * [[Kalman and Bayesian Filters資源]]
 
-機率分布
+機率分布  
 [[機率分布書]]
 
-演算法
-[[判斷點在形狀裡面或是外面]]
+演算法  
+[[Ray Casting Algorithm 判斷點在形狀裡面或是外面]]

@@ -89,6 +89,7 @@ YOLO
 * [[darknet docker]]
 * [[darknet onnx converter]]
 * [[yolo cfg 解析]]
+* [[python 版darknet]]
 
 Darknet
 * [[理解Darknet]]

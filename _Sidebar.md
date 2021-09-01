@@ -92,6 +92,7 @@ YOLO
 * [[python 版darknet]]
 * [[實作yolov1]]
 * [[實作yolov3]]
+* [[Selective Search]]
 
 Darknet
 * [[理解Darknet]]

@@ -63,7 +63,7 @@ $ ssh -X -C user@hostname
 * 設定backend
 ```
 import matplotlib
-matplotlib.use('GTKAgg')  # Or any other X11 back-end
+matplotlib.use('TkAgg')  # Or any other X11 back-end
 # TkAgg  似乎比GTKAgg還快
 
 ```

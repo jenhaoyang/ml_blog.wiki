@@ -94,6 +94,7 @@ YOLO
 * [[實作yolov3]]
 * [[Selective Search]]
 * [[Pytorch yolo]]
+* [[yolov2]]
 
 Darknet
 * [[理解Darknet]]

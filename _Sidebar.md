@@ -28,6 +28,7 @@ Numpy
 
 Neural Network
 * [[簡單Conv net]]
+* [[activation function]]
 
 醫療影像
 * [[SimpleITK]]

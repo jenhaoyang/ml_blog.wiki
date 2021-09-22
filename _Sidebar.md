@@ -128,6 +128,7 @@ Object Tracking
 * [[【MOT】详解SORT与卡尔曼滤波算法]]
 * [[卡爾曼濾波]]
 * [[sort : SIMPLE ONLINE AND REALTIME TRACKING]]
+* [[SORT追蹤實作參考]]
 
 車牌辨識
 * [[github專案]]

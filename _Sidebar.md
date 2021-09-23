@@ -61,7 +61,7 @@ OpenCV
 * [[read write bytes string image]]
 * [[opencv with cuda]]
 * [[docker 安裝opencv python]]
-* [[opencv顯示伺服器影像]]
+* [[opencv顯示伺服器影像(舊)]]
 * [[opencv darknet]]
 * [[opencv dnn with gpu]]
 * [[opencv docker with gpu]]

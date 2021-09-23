@@ -62,9 +62,26 @@ $ ssh -X -C user@hostname
 # 3. 將matplotlib backend設定為使用支援x11的
 * 設定backend
 ```
+import cv2
+import matplotlib.pyplot as plt
 import matplotlib
-matplotlib.use('TkAgg')  # Or any other X11 back-end
-# TkAgg  似乎比GTKAgg還快
+matplotlib.use('TkAgg')
+
+video = cv2.VideoCapture("video_ource",cv2.CAP_IMAGES)
+
+
+plt.ion()
+fig = plt.figure()
+ax1 = fig.add_subplot(111, aspect='equal')
+
+while True:
+    success, frame = video.read()
+    print("try")
+    if success:   
+        print("good")
+        ax1.imshow(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
+        fig.canvas.flush_events()
+        plt.draw()
 
 ```
 

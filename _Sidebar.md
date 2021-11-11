@@ -97,6 +97,7 @@ YOLO
 * [[Selective Search]]
 * [[Pytorch yolo]]
 * [[yolov2]]
+* [[取出coco dataset的一部分類別]]
 
 Darknet
 * [[理解Darknet]]

@@ -67,6 +67,7 @@ OpenCV
 * [[opencv docker with gpu]]
 * [[將資料夾內的圖片變成影片讀取]]
 * [[攝影機重新連線]]
+* [[opencv build from source]]
 
 Project
 * [[Lung Nodule]]

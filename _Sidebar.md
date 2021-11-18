@@ -181,3 +181,6 @@ Kalman and Bayesian Filters
 
 機器學習
 * [[貝葉思]]
+
+Mathematics for Machine Learning  
+* [[筆記]]

@@ -68,6 +68,7 @@ OpenCV
 * [[將資料夾內的圖片變成影片讀取]]
 * [[攝影機重新連線]]
 * [[opencv build from source]]
+* [[找不到libopencv_highgui.so]]
 
 Project
 * [[Lung Nodule]]

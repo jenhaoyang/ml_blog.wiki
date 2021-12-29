@@ -28,6 +28,7 @@ TensorFlow
 
 Numpy
 * [[視覺化理解numpy]]
+* [[複製大型array]]
 
 Neural Network
 * [[簡單Conv net]]

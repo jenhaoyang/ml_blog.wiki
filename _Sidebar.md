@@ -46,6 +46,7 @@ Jupyter Notebook
 * [[extension]]
 * [[互動式3D影像]]
 * [[useful magic function]]
+* [[將jupyter notebook 轉py檔進行版控]]
 
 Note
 * [[Pytorch 建立resnet]]

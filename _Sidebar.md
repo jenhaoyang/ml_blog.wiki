@@ -197,3 +197,6 @@ Data Version Control
 
 機器學習系統設計
 * [[機器學習系統設計參考]]
+
+ONNX 
+* [[pytorch 使用動態shape輸出onnx]]

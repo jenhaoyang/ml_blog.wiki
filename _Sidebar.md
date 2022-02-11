@@ -201,3 +201,6 @@ Data Version Control
 
 ONNX 
 * [[pytorch 使用動態shape輸出onnx]]
+
+平台跑分:
+* [[MLPerf]]
